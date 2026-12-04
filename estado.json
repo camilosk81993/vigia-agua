@@ -155,27 +155,14 @@
   "57526a9f53465523": 1796297802.8539011,
   "efea226b14acffef": 1796297803.1221068,
   "a48fef9263b6aae1": 1796369029.4437616,
-  "6ec144d6a8708138": 1796400652.9186532
+  "6ec144d6a8708138": 1796400652.9186532,
+  "0353ba96d80dc480": 1796425997.7501113,
+  "27174c539eadbc3c": 1796425997.750593,
+  "64474e0c762f873c": 1796425997.7507133,
+  "462244ea393be366": 1796425997.7507346,
+  "2a1327e89a8207e8": 1796425997.7539961
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [
-    "2026-10-21"
-   ],
-   "horas": [
-    "12:00",
-    "3:00 p.m."
-   ],
-   "resumen": "Circuito Yumbo Cobre (Grupo operativo de la red subterránea, revisará en la calle 35 N, con Av. 6 Bis, entre Santa Mónica Norte y Chipichape, para normalizar servicio.)",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-y-mantenimientos-miercoles-21-de-octubre-de-2026",
-   "titulo": "",
-   "detectada": "2026-10-21T07:34"
-  },
   {
    "tipos": [
     "agua",
@@ -676,6 +663,21 @@
    "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-mantenimientos-emcali-2026-12-04",
    "titulo": "",
    "detectada": "2026-12-04T11:10"
+  },
+  {
+   "tipos": [
+    "agua"
+   ],
+   "fechas": [
+    "2026-12-04",
+    "2026-12-13"
+   ],
+   "horas": [],
+   "resumen": "En el caso de Yumbo, la entrega de los equipos de bombeo totalmente reparados está prevista para el domingo **13 de diciembre**, con trabajo nocturno para restablecer la operación normal el lunes siguiente, mientras se abastece con carrotanques a los sectores sin servicio.; Santiago de Cali, 4 de dediciembre de 2026.** EMCALI avanza en la recuperación del servicio de agua potable en sectores de Yumbo y en algunos puntos del sector de Pance, al sur de Cali, tras presentarse fallas operativas en equipos e infraestructura de bombeo.; Santiago de Cali, 4 de dediciembre de 2026.** EMCALI avanza en la recuperación del servicio de agua potable en sectores de Yumbo y en algunos puntos del sector de Pance, al sur de Cali, tras presentarse fallas operativas en equipos e infraestructura de bombeo. (En Yumbo, la estación de bombeo Puerto Isaac, que está en proceso de modernización y repotenciación para ser entregada entre junio y julio del próximo año, presentó averías en sus bombas luego de que se reventara un empalme y el agua mojara uno de los equipos, además de registrarse ruidos en otro.); Esta situación afecta principalmente a los sectores como, Las Américas, San Jorge, Puerto Isaac, Finlandia, Dionisio, Yaison Caicedo, Belalcázar parte alta, San Fernando parte baja, Uribe Uribe parte alta, Quintas de Don Pío y Madrigal; mientras que en otras zonas como Uribe Uribe parte baja, Belalcázar parte baja, La Ceiba, Floral, Municipal, Jorge Eliécer Gaitán, Bolívar, Corbivalle y Juan Pablo II, se presenta baja presión.",
+   "fuente": "Portal Emcali",
+   "url": "https://portalemcali.onrender.com/noticias-detalles?id=noticia-aqueduct-normalizacion-servicio-agua-yumbo-pance-2026-12-04",
+   "titulo": "",
+   "detectada": "2026-12-04T18:13"
   }
  ],
  "sismos": [
