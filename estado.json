@@ -154,28 +154,10 @@
   "5192d14c6c1d9d4d": 1796297802.853117,
   "57526a9f53465523": 1796297802.8539011,
   "efea226b14acffef": 1796297803.1221068,
-  "a48fef9263b6aae1": 1796369029.4437616
+  "a48fef9263b6aae1": 1796369029.4437616,
+  "6ec144d6a8708138": 1796400652.9186532
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [
-    "2026-08-07",
-    "2026-10-19"
-   ],
-   "horas": [
-    "8:00 a.m.",
-    "9:00 p.m."
-   ],
-   "resumen": "Yumbo",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-y-mantenimientos-lunes-19-de-octubre-de-2026",
-   "titulo": "",
-   "detectada": "2026-10-19T08:06"
-  },
   {
    "tipos": [
     "agua",
@@ -677,6 +659,23 @@
    "url": "https://portalemcali.onrender.com/noticias-detalles?id=modernizacion-acueducto-alfonso-barberena-zona-industrial-yumbo-2026-12-03",
    "titulo": "",
    "detectada": "2026-12-03T06:36"
+  },
+  {
+   "tipos": [
+    "agua",
+    "energia"
+   ],
+   "fechas": [
+    "2026-12-04"
+   ],
+   "horas": [
+    "7:30 a.m."
+   ],
+   "resumen": "Alcantarillado: Yumbo",
+   "fuente": "Portal Emcali",
+   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-mantenimientos-emcali-2026-12-04",
+   "titulo": "",
+   "detectada": "2026-12-04T11:10"
   }
  ],
  "sismos": [
