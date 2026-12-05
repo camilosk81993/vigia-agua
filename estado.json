@@ -161,27 +161,10 @@
   "64474e0c762f873c": 1796425997.7507133,
   "462244ea393be366": 1796425997.7507346,
   "2a1327e89a8207e8": 1796425997.7539961,
-  "c18a183711aac20b": 1796477692.6318934
+  "c18a183711aac20b": 1796477692.6318934,
+  "adf7b5a68cf8dc00": 1796506190.510116
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [
-    "2026-10-24"
-   ],
-   "horas": [
-    "7:00 a.m.",
-    "5:00 p.m."
-   ],
-   "resumen": "Acopi (Calle 15 # 32 - 598); Uribe Yumbo (Carrera 12 # 11 -  18)",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-y-mantenimientos-sabado-24-de-octubre-de-2026",
-   "titulo": "",
-   "detectada": "2026-10-24T07:52"
-  },
   {
    "tipos": [
     "agua",
@@ -673,6 +656,21 @@
    "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-mantenimientos-emcali-2026-12-05",
    "titulo": "",
    "detectada": "2026-12-05T08:34"
+  },
+  {
+   "tipos": [
+    "agua"
+   ],
+   "fechas": [
+    "2026-12-05",
+    "2026-12-14"
+   ],
+   "horas": [],
+   "resumen": "Santiago de Cali, 5 de diciembre de 2026.** EMCALI continúa trabajando con todas sus capacidades técnicas y operativas para superar la contingencia presentada en la planta de bombeo de Puerto Isaac, en Yumbo.; A este operativo se sumó la Alcaldía de Yumbo, que dispuso carrotanques de su propiedad para apoyar la atención en los sectores de Vegas, Finlandia, Dionisio y Madrigal – Quintas de Don Pío.",
+   "fuente": "Portal Emcali",
+   "url": "https://portalemcali.onrender.com/noticias-detalles?id=noticia-aqueduct-suministro-agua-carrotanques-yumbo-puerto-isaac-2026-12-05",
+   "titulo": "",
+   "detectada": "2026-12-05T16:29"
   }
  ],
  "sismos": [
