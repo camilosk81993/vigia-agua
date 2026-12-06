@@ -162,27 +162,10 @@
   "462244ea393be366": 1796425997.7507346,
   "2a1327e89a8207e8": 1796425997.7539961,
   "c18a183711aac20b": 1796477692.6318934,
-  "adf7b5a68cf8dc00": 1796506190.510116
+  "adf7b5a68cf8dc00": 1796506190.510116,
+  "ef4aec0750fd7e91": 1796583489.5189483
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [
-    "2026-10-25"
-   ],
-   "horas": [
-    "10:00 a.m.",
-    "3:00 p.m."
-   ],
-   "resumen": "Circuito Cementera (Grupo operativo revisará en el sector de Mulaló en Yumbo, para normalizar servicio.)",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-y-mantenimientos-domingo-25-de-octubre-de-2026",
-   "titulo": "",
-   "detectada": "2026-10-25T10:15"
-  },
   {
    "tipos": [
     "agua"
@@ -671,6 +654,20 @@
    "url": "https://portalemcali.onrender.com/noticias-detalles?id=noticia-aqueduct-suministro-agua-carrotanques-yumbo-puerto-isaac-2026-12-05",
    "titulo": "",
    "detectada": "2026-12-05T16:29"
+  },
+  {
+   "tipos": [
+    "agua"
+   ],
+   "fechas": [
+    "2026-12-06"
+   ],
+   "horas": [],
+   "resumen": "Acueducto: Arroyohondo (Calle 15 # 27 A  176)",
+   "fuente": "Portal Emcali",
+   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-mantenimientos-emcali-2026-12-06",
+   "titulo": "",
+   "detectada": "2026-12-06T13:58"
   }
  ],
  "sismos": [
