@@ -163,26 +163,10 @@
   "2a1327e89a8207e8": 1796425997.7539961,
   "c18a183711aac20b": 1796477692.6318934,
   "adf7b5a68cf8dc00": 1796506190.510116,
-  "ef4aec0750fd7e91": 1796583489.5189483
+  "ef4aec0750fd7e91": 1796583489.5189483,
+  "97f567678340c7d0": 1796684758.7072356
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua"
-   ],
-   "fechas": [
-    "2026-10-27"
-   ],
-   "horas": [
-    "8:00 a.m.",
-    "9:00 p.m."
-   ],
-   "resumen": "Acopi Yumbo**, en la calle 12, hasta la calle 15, entre la carrera 25 A, hasta la carrera 26.",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=modernizacion-de-la-red-de-acueducto-martes-27-de-octubre-de-2026",
-   "titulo": "",
-   "detectada": "2026-10-26T07:55"
-  },
   {
    "tipos": [
     "agua",
@@ -668,6 +652,20 @@
    "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-mantenimientos-emcali-2026-12-06",
    "titulo": "",
    "detectada": "2026-12-06T13:58"
+  },
+  {
+   "tipos": [
+    "energia"
+   ],
+   "fechas": [
+    "2026-12-07"
+   ],
+   "horas": [],
+   "resumen": "Energía: Circuito Yumbo Cobre (Grupo operativo reparará un daño en pase subterráneo, en la Av. 6 N con calle 35, en el sector de Chipichape, para normalizar servicio.)",
+   "fuente": "Portal Emcali",
+   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-mantenimientos-emcali-2026-12-07",
+   "titulo": "",
+   "detectada": "2026-12-07T18:05"
   }
  ],
  "sismos": [
