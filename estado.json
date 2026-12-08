@@ -164,28 +164,11 @@
   "c18a183711aac20b": 1796477692.6318934,
   "adf7b5a68cf8dc00": 1796506190.510116,
   "ef4aec0750fd7e91": 1796583489.5189483,
-  "97f567678340c7d0": 1796684758.7072356
+  "97f567678340c7d0": 1796684758.7072356,
+  "2ff40fae05856644": 1796761355.3323245,
+  "5d3864bce463808a": 1796761355.3330936
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [
-    "2026-08-07",
-    "2026-10-26"
-   ],
-   "horas": [
-    "8:00 a.m.",
-    "5:00 p.m."
-   ],
-   "resumen": "Yumbo",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-y-mantenimientos-lunes-26-de-octubre-de-2026",
-   "titulo": "",
-   "detectada": "2026-10-26T07:55"
-  },
   {
    "tipos": [
     "agua"
@@ -666,6 +649,20 @@
    "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-mantenimientos-emcali-2026-12-07",
    "titulo": "",
    "detectada": "2026-12-07T18:05"
+  },
+  {
+   "tipos": [
+    "agua"
+   ],
+   "fechas": [
+    "2026-12-08"
+   ],
+   "horas": [],
+   "resumen": "Acueducto: La Estancia en Yumbo (Calle 15 # 12 A 00)",
+   "fuente": "Portal Emcali",
+   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-mantenimientos-emcali-2026-12-08",
+   "titulo": "",
+   "detectada": "2026-12-08T15:22"
   }
  ],
  "sismos": [
