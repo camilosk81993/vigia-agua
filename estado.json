@@ -166,46 +166,12 @@
   "ef4aec0750fd7e91": 1796583489.5189483,
   "97f567678340c7d0": 1796684758.7072356,
   "2ff40fae05856644": 1796761355.3323245,
-  "5d3864bce463808a": 1796761355.3330936
+  "5d3864bce463808a": 1796761355.3330936,
+  "d3db81bd9544b1dd": 1796841401.6530387,
+  "34bf91210fceb25d": 1796841401.853462,
+  "e6ac58badc902f75": 1796841401.9873588
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua"
-   ],
-   "fechas": [
-    "2026-10-29"
-   ],
-   "horas": [
-    "8:00 a.m.",
-    "11:00 p.m."
-   ],
-   "resumen": "Acopi Yumbo,** en la calle 12, hasta la calle 13, entre la carrera  37, hasta la carrera 40.",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=modernizacion-de-la-red-de-acueducto-jueves-29-de-octubre-de-2026",
-   "titulo": "",
-   "detectada": "2026-10-28T09:12"
-  },
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [
-    "2026-10-28"
-   ],
-   "horas": [
-    "9:00 a.m.",
-    "10:00 p.m.",
-    "7:00 a.m.",
-    "5:00 p.m."
-   ],
-   "resumen": "Yumbo",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-y-mantenimientos-miercoles-28-de-octubre-de-2026",
-   "titulo": "",
-   "detectada": "2026-10-28T09:13"
-  },
   {
    "tipos": [
     "agua",
@@ -663,6 +629,37 @@
    "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-mantenimientos-emcali-2026-12-08",
    "titulo": "",
    "detectada": "2026-12-08T15:22"
+  },
+  {
+   "tipos": [
+    "agua"
+   ],
+   "fechas": [],
+   "horas": [],
+   "resumen": "Cortes de agua en Cali y Yumbo: habrá sectores que estarán hasta 15 horas sin servicio - Alerta. Cortes de agua en Cali y Yumbo: habrá sectores que estarán hasta 15 horas sin servicio &nbsp;&nbsp; Alerta",
+   "fuente": "Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcDdrMzJuRWtvQm9LQk4yWTgzNEp5bXhwX3NpejE5dXNPWjE0bm9sYU13bzVPNG02NHl2bkNWWlUtTjRzUk9fdFBWWGtuSzVmRktGY1plX0ROVm1kUjJsdU1najBPcURoZXJZbmFXQlNqRm9YN1UzTHVFUWRUYjdURnZTTVBjTnRwWHA2X0w3Um9CUkljNnRCR1UtOUVCX3FIdzNwczk0aWnSAagBQVVfeXFMUDNxRUFqOUFOUmU3U1hyV1dUZV9abUpJamZhNXZBaWlJMmdWWWhsQkRmdDVKdjRZTTQwUk9XdzNTbUFLYmNvZ1dFRXpzSUhRTTZ6a2FmcDJRbGExUzJEb0lRS295MTdZQ2NIQzNyeHFENFhwalFEcjhLRFdvNG9LOTU5NFpva3BGM3U2QUdXWlJYeVd2c3FfMGZCallHdkFXNzNOTHR1akJP?oc=5",
+   "titulo": "Cortes de agua en Cali y Yumbo: habrá sectores que estarán hasta 15 horas sin servicio - Alerta",
+   "detectada": "2026-12-09T13:36"
+  },
+  {
+   "tipos": [
+    "agua"
+   ],
+   "fechas": [
+    "2026-12-10"
+   ],
+   "horas": [
+    "7:00 a.m.",
+    "6:00 p.m.",
+    "10:00 a.m.",
+    "10:00 p.m."
+   ],
+   "resumen": "Acopi  Yumbo**, en la calle 7, hasta la calle 15, entre la carrera 27, hasta la carrera 40.",
+   "fuente": "Portal Emcali",
+   "url": "https://portalemcali.onrender.com/noticias-detalles?id=modernizacion-acueducto-san-pascual-cencar-yumbo-2026-12-10",
+   "titulo": "",
+   "detectada": "2026-12-09T13:36"
   }
  ],
  "sismos": [
