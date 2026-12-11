@@ -172,22 +172,12 @@
   "e6ac58badc902f75": 1796841401.9873588,
   "7dd27c2723aac6d6": 1796889294.4358816,
   "1e0ee7620f8aedbe": 1796889294.4359498,
-  "15f921c9c687b000": 1796950349.0049663
+  "15f921c9c687b000": 1796950349.0049663,
+  "e1f8f873a5aa54fd": 1797004635.319839,
+  "350d64e6a89776f7": 1797004635.3199024,
+  "7edebe97a6ed0afd": 1797004635.3209975
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [],
-   "horas": [],
-   "resumen": "¡Mirá, ve! EMCALI anuncia cortes de agua y luz en Cali y Yumbo: estarán hasta 15 horas sin servicio - Alerta. ¡Mirá, ve! EMCALI anuncia cortes de agua y luz en Cali y Yumbo: estarán hasta 15 horas sin servicio &nbsp;&nbsp; Alerta",
-   "fuente": "Noticias",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQazZXRUF1U29sNDlzYUFrRmJjRktPX0pUWDIyNVZKeWdXOWI3OEdMRWNDRF9XTXV5NlBYSm14bUVzbnhwbm8yNnVYOTlmSDdMa0c2dlMtenFkMGF1TkY0MmZRZzF5bTF0RTJDTnBXYUdkcUlNVXpXTmJ1SnJyXzRkS3ZJRmpWejVQcEE5RUlR0gGOAUFVX3lxTE1FQ3AxUEdURlBYWUtrSEFkb1Rnem16UWJNbUVpZGU5U0dYTmxJUU9JWHBaaVl0OUlfMjBxWWZ5cklTbVdXVk5MeDFCNHdNcURKMnlSMlFLb18xX3l5WTFpM0lhUmZMMzNJRDZoUHRRQ0FTUEpGWEEwQ1ViMDdpLTEwT3haTlhKSlZEQkdTcXc?oc=5",
-   "titulo": "¡Mirá, ve! EMCALI anuncia cortes de agua y luz en Cali y Yumbo: estarán hasta 15 horas sin servicio - Alerta",
-   "detectada": "2026-10-28T14:33"
-  },
   {
    "tipos": [
     "agua"
@@ -663,6 +653,24 @@
    "url": "https://portalemcali.onrender.com/noticias-detalles?id=modernizacion-acueducto-san-pascual-cencar-yumbo-2026-12-10",
    "titulo": "",
    "detectada": "2026-12-09T13:36"
+  },
+  {
+   "tipos": [
+    "agua",
+    "energia"
+   ],
+   "fechas": [
+    "2026-12-11"
+   ],
+   "horas": [
+    "7:30",
+    "11:00 a.m."
+   ],
+   "resumen": "Acueducto: Acopi (Carrera 34 # 13 A 251) · Alcantarillado: Yumbo",
+   "fuente": "Portal Emcali",
+   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-mantenimientos-emcali-2026-12-11",
+   "titulo": "",
+   "detectada": "2026-12-11T10:57"
   }
  ],
  "sismos": [
