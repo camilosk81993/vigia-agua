@@ -180,27 +180,12 @@
   "3e7710a9f5aa6f02": 1797119196.3026195,
   "8c64238528b60f43": 1797119196.3037398,
   "e606a69dd410f2ae": 1797119196.3047135,
-  "c5bf4d46ca859cda": 1797214548.9811156
+  "c5bf4d46ca859cda": 1797214548.9811156,
+  "e9ec6777956a33ae": 1797270383.1687365,
+  "21b7bbe0e49925b0": 1797270383.1687853,
+  "bf4d0421a2718606": 1797270383.3236535
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [
-    "2026-11-03"
-   ],
-   "horas": [
-    "8:00 a.m.",
-    "5:00 p.m."
-   ],
-   "resumen": "Acopi (Carrera 39 entre la calle 12 A hasta la calle 13); Yumbo",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-y-mantenimientos-martes-3-de-noviembre-de-2026",
-   "titulo": "",
-   "detectada": "2026-11-03T10:42"
-  },
   {
    "tipos": [
     "agua",
@@ -672,6 +657,25 @@
    "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-mantenimientos-emcali-2026-12-13",
    "titulo": "",
    "detectada": "2026-12-13T21:15"
+  },
+  {
+   "tipos": [
+    "agua",
+    "energia"
+   ],
+   "fechas": [
+    "2026-12-14"
+   ],
+   "horas": [
+    "10:00 a.m.",
+    "10:00 p.m.",
+    "7:30 a.m."
+   ],
+   "resumen": "Acueducto: La Estancia en Yumbo (Calle 15 # 13 - 00); Acopi (Carrera 34 # 13 A 251) · Alcantarillado: Yumbo",
+   "fuente": "Portal Emcali",
+   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-mantenimientos-emcali-2026-12-14",
+   "titulo": "",
+   "detectada": "2026-12-14T12:46"
   }
  ],
  "sismos": [
