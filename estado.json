@@ -179,27 +179,10 @@
   "45ba5a0df71032c5": 1797062383.8254702,
   "3e7710a9f5aa6f02": 1797119196.3026195,
   "8c64238528b60f43": 1797119196.3037398,
-  "e606a69dd410f2ae": 1797119196.3047135
+  "e606a69dd410f2ae": 1797119196.3047135,
+  "c5bf4d46ca859cda": 1797214548.9811156
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua"
-   ],
-   "fechas": [
-    "2026-11-04"
-   ],
-   "horas": [
-    "8:00 a.m.",
-    "9:00 p.m.",
-    "6:00 p.m."
-   ],
-   "resumen": "Se llevará a cabo un trabajo de mejoramiento hidráulico en el tanque las Américas en el municipio de Yumbo.**; Las Américas en Yumbo,** en la calle 6 A hasta la calle 10, entre la carrera 16 hasta la carrera 19.",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=modernizacion-de-la-red-de-acueducto-miercoles-4-de-noviembre-de-2026",
-   "titulo": "",
-   "detectada": "2026-11-03T10:42"
-  },
   {
    "tipos": [
     "agua",
@@ -675,6 +658,20 @@
    "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-mantenimientos-emcali-2026-12-11",
    "titulo": "",
    "detectada": "2026-12-11T10:57"
+  },
+  {
+   "tipos": [
+    "agua"
+   ],
+   "fechas": [
+    "2026-12-13"
+   ],
+   "horas": [],
+   "resumen": "Acueducto: Acopi (Carrera 34 # 13 A 251)",
+   "fuente": "Portal Emcali",
+   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-mantenimientos-emcali-2026-12-13",
+   "titulo": "",
+   "detectada": "2026-12-13T21:15"
   }
  ],
  "sismos": [
