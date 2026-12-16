@@ -186,30 +186,12 @@
   "bf4d0421a2718606": 1797270383.3236535,
   "df074fb16ff82e95": 1797341654.7808392,
   "ffc542bcf013d852": 1797403642.518394,
-  "ac470925b2232c1c": 1797403642.5188608
+  "ac470925b2232c1c": 1797403642.5188608,
+  "9e3ede3723352f31": 1797442854.9265218,
+  "3c225070a4a8afc1": 1797442855.1686273,
+  "2f356f4723151bc4": 1797442855.1703665
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [
-    "2026-08-07",
-    "2026-11-05"
-   ],
-   "horas": [
-    "8:00 a.m.",
-    "11:00 p.m.",
-    "9:00 p.m.",
-    "12:00"
-   ],
-   "resumen": "Yumbo",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-y-mantenimientos-jueves-5-de-noviembre-de-2026",
-   "titulo": "",
-   "detectada": "2026-11-05T11:52"
-  },
   {
    "tipos": [
     "agua",
@@ -679,6 +661,20 @@
    "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-mantenimientos-emcali-2026-12-14",
    "titulo": "",
    "detectada": "2026-12-14T12:46"
+  },
+  {
+   "tipos": [
+    "agua"
+   ],
+   "fechas": [
+    "2026-12-17"
+   ],
+   "horas": [],
+   "resumen": "Cortes de agua en Cali y Yumbo este jueves: a llenar los baldes porque durarán hasta 15 horas - Alerta. Cortes de agua en Cali y Yumbo este jueves: a llenar los baldes porque durarán hasta 15 horas &nbsp;&nbsp; Alerta",
+   "fuente": "Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmJLQ0lqZ3I3N0ZrSWJOSlFYUEpZQkFDWTNqQ0t2bTMxWkRlR1N1WG4xYzhwZUViNFV4SmdPcmtJdDhrZGZNTVBENGtrWWNZOHRHbnkwMENsUU5SYXIzcnNFTkptWmdFNnBZQi1hZVpIX19xT0gtVkVuTm5lOUhyOURqOVNHZmlpdFNKNUpLZ0lOQnU0ZHFLSVhGS3RQQlgwZUpkcmlCRy04REHSAasBQVVfeXFMUGkzMkx0Sy05RTNKUXRhcDdLcnYwT1pPZTI2cUx6S3o5QzRndHZ6R1pWcmRuazF3M1E2SlNjQUlaNkc1YnYwcTFGYzRQZUgxYzZWY1ZqT3dlSUFhM1lHS3R1QUFNVWU5Xy0yOFF4UV9saVhmOERreUJWR21pR3pNLS0zUGJJOEF1a3NFdTdGcnJ5U2FDaVpBS1ZJdFhKRUFZb0d3Qld5ME9zQ19V?oc=5",
+   "titulo": "Cortes de agua en Cali y Yumbo este jueves: a llenar los baldes porque durarán hasta 15 horas - Alerta",
+   "detectada": "2026-12-16T12:40"
   }
  ],
  "sismos": [
