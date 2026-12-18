@@ -195,27 +195,10 @@
   "47a80c9dce2621f3": 1797526553.2135715,
   "be4a24feff739caa": 1797526553.2138145,
   "99e43e353966dc5b": 1797526553.2138906,
-  "164b3e8af6af7bda": 1797570700.5778472
+  "164b3e8af6af7bda": 1797570700.5778472,
+  "c5b79a327c1db57a": 1797612699.494491
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [
-    "2026-11-06"
-   ],
-   "horas": [
-    "8:00 a.m.",
-    "5:00 p.m."
-   ],
-   "resumen": "Puerto Isaac en Yumbo (Calle 15 # 16 - 20); Yumbo",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-y-mantenimientos-viernes-6-de-noviembre-de-2026",
-   "titulo": "",
-   "detectada": "2026-11-06T12:01"
-  },
   {
    "tipos": [
     "agua",
@@ -681,6 +664,20 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmJLQ0lqZ3I3N0ZrSWJOSlFYUEpZQkFDWTNqQ0t2bTMxWkRlR1N1WG4xYzhwZUViNFV4SmdPcmtJdDhrZGZNTVBENGtrWWNZOHRHbnkwMENsUU5SYXIzcnNFTkptWmdFNnBZQi1hZVpIX19xT0gtVkVuTm5lOUhyOURqOVNHZmlpdFNKNUpLZ0lOQnU0ZHFLSVhGS3RQQlgwZUpkcmlCRy04REHSAasBQVVfeXFMUGkzMkx0Sy05RTNKUXRhcDdLcnYwT1pPZTI2cUx6S3o5QzRndHZ6R1pWcmRuazF3M1E2SlNjQUlaNkc1YnYwcTFGYzRQZUgxYzZWY1ZqT3dlSUFhM1lHS3R1QUFNVWU5Xy0yOFF4UV9saVhmOERreUJWR21pR3pNLS0zUGJJOEF1a3NFdTdGcnJ5U2FDaVpBS1ZJdFhKRUFZb0d3Qld5ME9zQ19V?oc=5",
    "titulo": "Cortes de agua en Cali y Yumbo este jueves: a llenar los baldes porque durarán hasta 15 horas - Alerta",
    "detectada": "2026-12-16T12:40"
+  },
+  {
+   "tipos": [
+    "agua"
+   ],
+   "fechas": [
+    "2026-12-18"
+   ],
+   "horas": [],
+   "resumen": "Acueducto: Acopi (Carrera 34 # 13 A 251)",
+   "fuente": "Portal Emcali",
+   "url": "https://portalemcali.onrender.com/noticias-detalles?id=general-reparaciones-y-mantenimientos-emcali-2026-12-18",
+   "titulo": "",
+   "detectada": "2026-12-18T11:51"
   }
  ],
  "sismos": [
