@@ -198,39 +198,12 @@
   "164b3e8af6af7bda": 1797570700.5778472,
   "c5b79a327c1db57a": 1797612699.494491,
   "a03de33004b9c584": 1797694138.4781861,
-  "155bd8cf4f891ba4": 1797783366.2808552
+  "155bd8cf4f891ba4": 1797783366.2808552,
+  "8af47dab5ee6e30e": 1797881172.247682,
+  "91ceeaf9cb4426e4": 1797881172.574395,
+  "29338fd37a326020": 1797881172.574471
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [
-    "2026-11-07"
-   ],
-   "horas": [],
-   "resumen": "Juan Pablo en Yumbo (Calle 15 # 15 - 75)",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-y-mantenimientos-sabado-7-de-noviembre-de-2026",
-   "titulo": "",
-   "detectada": "2026-11-07T09:45"
-  },
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [
-    "2026-11-08"
-   ],
-   "horas": [],
-   "resumen": "Juan Pablo en Yumbo (Calle 15 # 15 - 75); Circuito Las Cruces. (Grupo operativo revisará en un sector del barrio San Fernando en Yumbo, para dejar normalizado el servicio.)",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-y-mantenimientos-domingo-8-de-noviembre-de-2026",
-   "titulo": "",
-   "detectada": "2026-11-08T10:26"
-  },
   {
    "tipos": [
     "agua",
@@ -680,6 +653,35 @@
    "url": "https://portalemcali.onrender.com/noticias-detalles?id=general-reparaciones-y-mantenimientos-emcali-2026-12-18",
    "titulo": "",
    "detectada": "2026-12-18T11:51"
+  },
+  {
+   "tipos": [
+    "agua"
+   ],
+   "fechas": [],
+   "horas": [],
+   "resumen": "…ón temporal de agua en barrios de Cali y zona industrial de Yumbo por trabajos de Emcali - Pulzo. Suspensión temporal de agua en barrios de Cali y zona industrial de Yumbo por trabajos de Emcali &nbsp;&nbsp; Pulzo",
+   "fuente": "Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQejdBTDRWRU9HQl82Qkx1ekwxSld4cTFXODd5RElqV0ZrLXFrZjhwbG11RG9NSVRKMUxzeGJsRkVMSEZ0OFdnd0NHRkdVdkg0RGxLczkyNHhVVzMtMzh3V3FGazdKTk1YZGdQSGN0MElBWkRfQ3Jkc2p5S0U3ZnBxQTVYcWVfZWVVNHdyVXJSQUNRdDlHSXg1N1NMbkRrYXhSZnJSRTBTc19JTURSVnJMTTZNdXcyQjlnYUVyREQ2SDlqbk3SAcgBQVVfeXFMUEJFLVdnR0F1ZTlmekRvWlVMeFpJZ09JNHBYXzF4M1F5T3dTNFJtdngway1qYjRJNjNOLWdyMU8tVjNDV3VUUEZNcllHZ09qdUJFU0VLTndlaWVhcWpnRG83S2k1cFVLQ0lxdUkzRUtPSi1TTGxneEdVRzl1SUxTU2F2ZHdncHRjdDBSenZQUnJsOG9qWXliamVzQU9SempEcE9hTWZQUHprSkF6YjFLNjc4TGtsdWtOX0I4RFlMSmRsYTdhQ1dfRnI?oc=5",
+   "titulo": "Suspensión temporal de agua en barrios de Cali y zona industrial de Yumbo por trabajos de Emcali - Pulzo",
+   "detectada": "2026-12-21T14:26"
+  },
+  {
+   "tipos": [
+    "agua",
+    "energia"
+   ],
+   "fechas": [
+    "2026-12-21"
+   ],
+   "horas": [
+    "7:30 a.m."
+   ],
+   "resumen": "Acueducto: Cencar en Yumbo (Calle 15 con carrera 21) · Alcantarillado: Yumbo",
+   "fuente": "Portal Emcali",
+   "url": "https://portalemcali.onrender.com/noticias-detalles?id=general-reparaciones-y-mantenimientos-emcali-2026-12-21",
+   "titulo": "",
+   "detectada": "2026-12-21T14:26"
   }
  ],
  "sismos": [
