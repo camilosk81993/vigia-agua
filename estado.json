@@ -203,26 +203,11 @@
   "91ceeaf9cb4426e4": 1797881172.574395,
   "29338fd37a326020": 1797881172.574471,
   "f0ade03cabda3f3a": 1797926233.669383,
-  "edafee181a22ee9d": 1797926233.6698105
+  "edafee181a22ee9d": 1797926233.6698105,
+  "95cb2d8536474558": 1797953494.5577178,
+  "f45523606eb11e57": 1797953494.6985512
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [
-    "2026-11-09"
-   ],
-   "horas": [
-    "7:30 a.m."
-   ],
-   "resumen": "Yumbo",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-y-mantenimientos-lunes-9-de-noviembre-de-2026",
-   "titulo": "",
-   "detectada": "2026-11-09T16:03"
-  },
   {
    "tipos": [
     "agua",
@@ -684,6 +669,24 @@
    "url": "https://portalemcali.onrender.com/noticias-detalles?id=general-reparaciones-y-mantenimientos-emcali-2026-12-21",
    "titulo": "",
    "detectada": "2026-12-21T14:26"
+  },
+  {
+   "tipos": [
+    "agua",
+    "energia"
+   ],
+   "fechas": [
+    "2026-08-07",
+    "2026-12-22"
+   ],
+   "horas": [
+    "7:30 a.m."
+   ],
+   "resumen": "Energía: Circuito Acopi (En la zona industrial de Yumbo, en la carrera 28 A entre calle 11 y calle 12); Circuito Acopi (En la zona industrial de Yumbo, en la carrera 28 A entre calle 11 y calle 12) · Alcantarillado: Yumbo",
+   "fuente": "Portal Emcali",
+   "url": "https://portalemcali.onrender.com/noticias-detalles?id=general-reparaciones-y-mantenimientos-emcali-2026-12-22",
+   "titulo": "",
+   "detectada": "2026-12-22T10:31"
   }
  ],
  "sismos": [
