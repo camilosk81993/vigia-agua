@@ -212,43 +212,12 @@
   "7d98a1f05abc4e19": 1798122237.4265454,
   "5ccbac58d11c3087": 1798203009.2266712,
   "33a73e6399da0d94": 1798300714.9439545,
-  "533f8de0d3273c9e": 1798388787.3009017
+  "533f8de0d3273c9e": 1798388787.3009017,
+  "66e406919365c82f": 1798479737.8523123,
+  "d67a3a652242297b": 1798479738.0281956,
+  "b9ce13f3f23a0dfe": 1798479738.0282738
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [
-    "2026-11-13"
-   ],
-   "horas": [
-    "8:00 a.m.",
-    "8:00 p.m.",
-    "7:30 a.m."
-   ],
-   "resumen": "Uribe en Yumbo (Carrera 9 # 8 - 15); Fray Peña en Yumbo (Calle 25 D # 1 -30); Yumbo",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-y-mantenimientos-emcali-viernes-13-de-noviembre-de-2026",
-   "titulo": "",
-   "detectada": "2026-11-13T12:56"
-  },
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [
-    "2026-11-15"
-   ],
-   "horas": [],
-   "resumen": "Circuito Pedregal (Grupo operativo, cambiará transformador quemado en el barrio Belalcázar en Yumbo, para normalizar el servicio)",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-y-mantenimientos-emcali-domingo-15-de-noviembre-de-2026",
-   "titulo": "",
-   "detectada": "2026-11-15T09:43"
-  },
   {
    "tipos": [
     "agua",
@@ -691,6 +660,36 @@
    "url": "https://portalemcali.onrender.com/noticias-detalles?id=general-reparaciones-y-mantenimientos-emcali-2026-12-23",
    "titulo": "",
    "detectada": "2026-12-23T09:51"
+  },
+  {
+   "tipos": [
+    "agua"
+   ],
+   "fechas": [],
+   "horas": [],
+   "resumen": "…provocará suspensión temporal de agua en sectores de Cali y Yumbo - Pulzo. Mantenimiento de acueducto de Emcali provocará suspensión temporal de agua en sectores de Cali y Yumbo &nbsp;&nbsp; Pulzo",
+   "fuente": "Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTnJSVXhMcHYtSVZQTXVHaXp0YV9WNzJidW1FZWtYOUFiTnlSdk5aTDYxdl9OcGVEWkdtNGJXZ1lQN2txUXZrRjVxX0ZFTk5rZDg3Q0NYMUFOUzRSdE9GZHdmZGFzRGwyMEhBMk1qeFdmWlk0LTdYMk83SkFIZFR4Q0ZTUEo3OGZGdDYxd2RBQlJ6S1lEOGVTOGJrYnVrYWFZckcxQzJuYjhUUVlaT1h5aVJUUVo2YlVNOGFiS0IyZ0hjVjTSAcgBQVVfeXFMUDZrZjFidTY4aEZIRGdDTEdZQ2YwQzZ0aWJvUG5QcmY1MlZfQmVTMzhCVk5XSTVjYlhtczRmRTN0ZDdDaVVCUGc5RUtLbFlqZ0JHdGJadm1qdTBLbDNoQUh2TTBpOFROY3RxVkpCRXJsT25XQjdSU1NyQ1dDZWhRTG1ZMUUzdUhycVQxbDVvSDRaZ3hyRGE5a0YxYUFuNTl0SXR1bjU1R0JkYzBsRVNNeWJEcjJEV1lJcE1lbkRYelI5QnNvX3k0cF8?oc=5",
+   "titulo": "Mantenimiento de acueducto de Emcali provocará suspensión temporal de agua en sectores de Cali y Yumbo - Pulzo",
+   "detectada": "2026-12-28T12:42"
+  },
+  {
+   "tipos": [
+    "agua",
+    "energia"
+   ],
+   "fechas": [
+    "2026-12-28"
+   ],
+   "horas": [
+    "7:30 a.m.",
+    "12:30 p.m."
+   ],
+   "resumen": "Acueducto: Uribe y Belalcázar en Yumbo · Alcantarillado: Yumbo",
+   "fuente": "Portal Emcali",
+   "url": "https://portalemcali.onrender.com/noticias-detalles?id=general-reparaciones-y-mantenimientos-emcali-2026-12-28",
+   "titulo": "",
+   "detectada": "2026-12-28T12:42"
   }
  ],
  "sismos": [
