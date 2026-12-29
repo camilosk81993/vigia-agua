@@ -215,26 +215,10 @@
   "533f8de0d3273c9e": 1798388787.3009017,
   "66e406919365c82f": 1798479737.8523123,
   "d67a3a652242297b": 1798479738.0281956,
-  "b9ce13f3f23a0dfe": 1798479738.0282738
+  "b9ce13f3f23a0dfe": 1798479738.0282738,
+  "4e270825dc8b67cf": 1798562794.1997123
  },
  "alertas": [
-  {
-   "tipos": [
-    "agua",
-    "energia"
-   ],
-   "fechas": [
-    "2026-11-17"
-   ],
-   "horas": [
-    "7:30 a.m."
-   ],
-   "resumen": "Yumbo",
-   "fuente": "Portal Emcali",
-   "url": "https://portalemcali.onrender.com/noticias-detalles?id=reparaciones-y-mantenimientos-emcali-martes-17-de-noviembre-de-2026",
-   "titulo": "",
-   "detectada": "2026-11-17T07:12"
-  },
   {
    "tipos": [
     "agua",
@@ -690,6 +674,24 @@
    "url": "https://portalemcali.onrender.com/noticias-detalles?id=general-reparaciones-y-mantenimientos-emcali-2026-12-28",
    "titulo": "",
    "detectada": "2026-12-28T12:42"
+  },
+  {
+   "tipos": [
+    "agua",
+    "energia"
+   ],
+   "fechas": [
+    "2026-12-29"
+   ],
+   "horas": [
+    "7:30 a.m.",
+    "12:30 p.m."
+   ],
+   "resumen": "Alcantarillado: Yumbo",
+   "fuente": "Portal Emcali",
+   "url": "https://portalemcali.onrender.com/noticias-detalles?id=general-reparaciones-y-mantenimientos-emcali-2026-12-29",
+   "titulo": "",
+   "detectada": "2026-12-29T11:46"
   }
  ],
  "sismos": [
